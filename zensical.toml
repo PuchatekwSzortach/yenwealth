@@ -1,6 +1,6 @@
 [project]
 site_name = "yenwealth"
-site_description = "An open-source Python framework for long-term personal finance simulations in Japan. Model NISA and iDeCo accounts, taxable investments, inflation, and Monte Carlo scenarios."
+site_description = "An open-source Python framework for long-term personal finance simulations for individuals living in Japan. Model NISA and iDeCo accounts, taxable investments, inflation, and Monte Carlo scenarios."
 site_url = "https://puchatekwszortach.github.io/yenwealth/"
 repo_url = "https://github.com/PuchatekwSzortach/yenwealth"
 edit_uri = "edit/main/docs/"
