@@ -20,19 +20,6 @@ nav = [
     ] },
 ]
 
-keywords = [
-    "Japan",
-    "yen",
-    "personal finance",
-    "financial planning",
-    "retirement",
-    "NISA",
-    "iDeCo",
-    "investment",
-    "simulation",
-    "Monte Carlo",
-]
-
 [project.theme]
 language = "en"
 logo = "assets/logo.png"
