@@ -1,5 +1,8 @@
 # Changelog
 
+### 1.0.1
+- improved - minor updates to project description and documentation
+
 ### 1.0.0
 - updated - ready to go out of beta! This release adds no changes other than version tag to 0.10.0
 
