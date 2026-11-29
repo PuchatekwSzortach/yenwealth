@@ -18,6 +18,24 @@ dependencies = [
     "pydantic>=2.12.1",
     "tqdm>=4.68.3"
 ]
+keywords = [
+    "Japan",
+    "yen",
+    "personal finance",
+    "financial planning",
+    "retirement",
+    "NISA",
+    "iDeCo",
+    "investment",
+    "simulation",
+    "Monte Carlo",
+]
+
+[project.urls]
+Homepage = "https://puchatekwszortach.github.io/yenwealth/"
+Documentation = "https://puchatekwszortach.github.io/yenwealth/"
+Repository = "https://github.com/PuchatekwSzortach/yenwealth"
+Issues = "https://github.com/PuchatekwSzortach/yenwealth/issues"
 
 [project.optional-dependencies]
 dev = [
